@@ -2,6 +2,10 @@
 
 Browse eight Metro Manila pottery and painting workshops from the SlotDrop group catalog. Listed prices are the published prices carried over from the catalog. Seat counts are course simulations.
 
+## Demo Link
+
+https://drive.google.com/file/d/165nCnsKgEUVoRA31GNtdeQ_GEWhI98-o/view?usp=sharing
+
 ## Run locally
 
 1. In Supabase SQL Editor, run `db/schema.sql` once in a blank project, then `db/seed.sql`. If using the already seeded SlotDrop individual project, skip this step.
