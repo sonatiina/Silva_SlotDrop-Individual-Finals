@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #faf7f2; color: #232823; font: 1rem/1.55 system-ui, sans-serif; }
+header { border-bottom: 1px solid #dbded4; }
+.shell { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+.bar, nav, .meta { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.bar { min-height: 4.5rem; }
+.brand { font-size: 1.6rem; font-weight: 800; text-decoration: none; color: inherit; letter-spacing: -.06em; }
+.brand span { color: #a34125; }
+a { color: #234634; text-underline-offset: .2em; }
+nav a, .listing a, .back { display: inline-flex; min-height: 44px; align-items: center; gap: .4rem; }
+nav [aria-current] { font-weight: 750; }
+main { padding-block: 2rem; }
+h1, h2, h3 { line-height: 1.12; overflow-wrap: anywhere; }
+h1 { font: 700 clamp(2.2rem, 6vw, 4.7rem)/1.03 Georgia, serif; margin: 0 0 1.25rem; max-width: 16ch; }
+h3 { font-size: 1.35rem; margin: 1rem 0 .5rem; }
+.hero { padding: clamp(1.35rem, 5vw, 4rem); background: #e5eadd; border-radius: 1.2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.listing, .notice { border: 1px solid #dbded4; border-radius: 1rem; background: #fff; padding: 1.25rem; overflow-wrap: anywhere; }
+.listing h1 { margin-top: 1rem; }
+.listing p { margin-block: .45rem; }
+.meta { color: #3e5144; text-transform: capitalize; font-size: .88rem; }
+.badge { background: #e5eadd; padding: .2rem .6rem; border-radius: 2rem; }
+.button, button { display: inline-flex; align-items: center; min-height: 44px; background: #234634; color: white; border-radius: .5rem; border: 0; padding: .65rem 1rem; font: inherit; text-decoration: none; cursor: pointer; }
+.filter { display: flex; align-items: center; flex-wrap: wrap; gap: .65rem; margin-bottom: 1.25rem; }
+select { min-height: 44px; max-width: 100%; font: inherit; padding-inline: .65rem; border: 1px solid #899187; border-radius: .35rem; background: white; }
+.back { margin-bottom: .65rem; }
+footer { padding: 1.5rem 0; border-top: 1px solid #dbded4; color: #3e5144; }
+:focus-visible { outline: 3px solid #a34125; outline-offset: 3px; }
