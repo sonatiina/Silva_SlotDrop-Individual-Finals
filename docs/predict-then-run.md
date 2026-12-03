@@ -1,16 +1,22 @@
 # Predict, then run
 
-Choose a function you wrote. Record three inputs and your predicted outputs before executing them.
+**Function:** `seatStatus(seats)`  
+**File:** `CatalogViewModel.js`
+
+The function converts the number of remaining seats into the availability label shown on a workshop card.
+
+## Predictions recorded before running
 
 | Input | Predicted output | Actual output |
 | --- | --- | --- |
-| | | |
-| | | |
-| | | |
+| `0` | `"Sold out"` | |
+| `1` | `"Low stock"` | |
+| `2` | `"Available"` | |
 
-Paste the real output and explain any mismatches.
+## Observed output and explanation
 
-## DevTools evidence
+0 → Sold out
+1 → Low stock
+2 → Available
 
-- `network-list.png`: Open the Painting filter. In Network, select the listing request and show its query string, HTTP 200 and JSON response.
-- `console-error.png`: Set Network to Offline, change the filter, then open the Console drawer so the Console and the page error are visible together. Restore connectivity and click Retry.
+All three outputs matched my predictions. I tested zero seats, one seat, and two seats to check the exact points where the availability label changes.

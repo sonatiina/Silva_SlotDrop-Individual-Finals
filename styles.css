@@ -26,3 +26,151 @@ select { min-height: 44px; max-width: 100%; font: inherit; padding-inline: .65re
 .back { margin-bottom: .65rem; }
 footer { padding: 1.5rem 0; border-top: 1px solid #dbded4; color: #3e5144; }
 :focus-visible { outline: 3px solid #a34125; outline-offset: 3px; }
+:root {
+  --cream: #fbf8ef;
+  --paper: #fffdf7;
+  --sand: #ddcbb7;
+  --cocoa: #7b4b36;
+  --forest: #264025;
+  --sage: #82896e;
+  --clay: #ad6b4b;
+}
+
+body {
+  background: var(--cream);
+  color: var(--forest);
+}
+
+header,
+.listing,
+.notice {
+  background: var(--paper);
+  border-color: var(--sand);
+}
+
+.hero { background: var(--sand); }
+.brand span { color: var(--clay); }
+a { color: var(--forest); }
+
+.meta,
+footer {
+  color: var(--cocoa);
+  border-color: var(--sand);
+}
+
+.badge {
+  color: var(--forest);
+  background: color-mix(in srgb, var(--sage) 24%, var(--cream));
+}
+
+.notice[role="alert"] {
+  border-inline-start: .3rem solid var(--clay);
+}
+
+.button,
+button {
+  background: var(--forest);
+  color: var(--cream);
+}
+
+.button:hover,
+button:hover {
+  background: var(--cocoa);
+}
+
+.filter {
+  padding-inline: 1.25rem;
+}
+
+.filter select {
+  appearance: none;
+  padding-inline: .85rem 2.25rem;
+  border-color: var(--sage);
+  color: var(--forest);
+  background: var(--paper)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23264025' stroke-width='1.5'/%3E%3C/svg%3E")
+    no-repeat right .85rem center;
+}
+
+.listing {
+  display: flex;
+  flex-direction: column;
+}
+
+.listing a {
+  justify-content: center;
+  margin-top: auto;
+  padding: .65rem 1rem;
+  border: 1px solid var(--forest);
+  border-radius: .5rem;
+  background: transparent;
+  color: var(--forest);
+  text-decoration: none;
+}
+
+.listing p:has(+ a) {
+  margin-bottom: 1rem;
+}
+
+.listing a:hover,
+.listing a:focus-visible {
+  background: var(--forest);
+  color: var(--cream);
+}
+
+:focus-visible {
+  outline-color: var(--cocoa);
+}
+
+/* Browse page */
+main:has(.filter) > h1 {
+  color: var(--cocoa);
+}
+
+.filter {
+  width: fit-content;
+  max-width: 100%;
+  padding: .75rem 1.25rem;
+  border-inline-start: 4px solid var(--clay);
+  border-radius: .75rem;
+  background: var(--sand);
+  color: var(--cocoa);
+  font-weight: 650;
+}
+
+.filter select {
+  min-width: 0;
+  font-weight: 500;
+}
+
+main:has(.filter) .listing {
+  background: var(--paper);
+  border-block-start: 4px solid var(--clay);
+}
+
+main:has(.filter) .listing h3 {
+  color: var(--cocoa);
+}
+
+main:has(.filter) .meta > span:first-child {
+  color: var(--cocoa);
+  font-weight: 650;
+}
+
+main:has(.filter) .badge {
+  background: color-mix(in srgb, var(--sage) 40%, var(--cream));
+  color: var(--forest);
+  border: 1px solid var(--sage);
+}
+
+@media (max-width: 420px) {
+  .filter {
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .filter select {
+    width: 100%;
+  }
+}
